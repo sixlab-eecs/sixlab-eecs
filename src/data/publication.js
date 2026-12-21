@@ -3,7 +3,7 @@ const publications = [
     {
         title: "CallEEG: Sharing Cognitive Engagement to Support Mutual Awareness in Video-Mediated Communication",
         authors: "Sieun Kim, Zhiyu Jia, Kevin Qu, Cherilyn Surianto, Kai Kin Sou, Felix Lu, Yiyue Luo, Junyi Zhu",
-        venue: "CHI 2027 (To appear)",
+        venue: "In Proceedings of ACM CHI 2027 (To appear)",
         thumbnail: "chi27_calleeg.png",
         links: {},
     },
