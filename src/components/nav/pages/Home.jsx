@@ -92,14 +92,13 @@ export default function Home(props) {
                         {item.description || "(Details coming soon)"}
                         {item.link && (
                         <>
-                            {" "}
-                            [
+                            {" ["}
                             {item.link.startsWith("http") ? (
                             <a href={item.link} target="_blank" rel="noopener noreferrer">details</a>
                             ) : (
                             <Link to={item.link}>details</Link>
                             )}
-                            ]
+                            {"]"}
                         </>
                         )}
                         </span>

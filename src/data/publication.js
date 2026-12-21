@@ -8,11 +8,24 @@ const publications = [
         links: {},
     },
     {
+        title: "ActiFlow: Active Bed-Frame Vibration Sensing for Sleep Respiratory Airflow Monitoring",
+        authors: "Jiale Zhang, Shufeng Yin, Lingxiao Yang, Amanda Xia, Kaiyi Guo, Yuyan Wu, Daniel Vena, Yiyue Luo, Pei Zhang, Junyi Zhu",
+        venue: "In Proceedings of ACM CHI 2027 (To appear)",
+        links: {},
+    },
+    {
+        title: "RespiraFrame: On-Frame Respiratory Monitoring via Electrical Impedance Tomography and Bone-Conduction Acoustics",
+        authors: "Kaiyi Guo, Shufeng Yin, Jiale Zhang, Yizhe Shen, Zuchen Li, Junyi Zhu",
+        venue: "In Proceedings of ACM CHI 2027 (To appear)",
+        links: {},
+    },
+    {
         title: "SleepVibe: Sleep Stage Monitoring Through Active Bed-Frame Vibration",
         authors: "Jiale Zhang, Shufeng Yin, Lingxiao Yang, Jisu Yim, Kaiyi Guo, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu",
         venue: "ACM IMWUT 2026 (To Appear)",
         thumbnail: "imwut26_SleepVibe.jpg",
         links: {
+            DOI: "https://dl.acm.org/doi/10.1145/3857933",
             PDF: "/pdfs/2027-IMWUT-SleepVibe.pdf",
         },
     },

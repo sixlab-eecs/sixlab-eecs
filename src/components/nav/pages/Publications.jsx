@@ -5,14 +5,16 @@ import publications, { posters } from "../../../data/publication";
 
 function PublicationCard({ pub, compact = false }) {
     return (
-        <Card className={`publication-card mb-3 p-3 border-0 ${compact ? "poster-card" : "paper-card"}`}>
-            <a href={pub.links.PDF} className="publication-image-link">
-                <img
-                    src={"/publications/" + pub.thumbnail}
-                    alt={pub.title}
-                    className="publication-image rounded w-100"
-                />
-            </a>
+        <Card className={`publication-card mb-3 p-3 border-0 ${compact ? "poster-card" : "paper-card"} ${pub.thumbnail ? "has-thumbnail" : ""}`}>
+            {pub.thumbnail && (
+                <a href={pub.links.PDF} className="publication-image-link">
+                    <img
+                        src={"/publications/" + pub.thumbnail}
+                        alt={pub.title}
+                        className="publication-image rounded w-100"
+                    />
+                </a>
+            )}
             <div className="publication-details">
                 <h3 className="pub-title mb-1">
                     {pub.links.PDF ? <a href={pub.links.PDF}>{pub.title}</a> : pub.title}

@@ -24,8 +24,8 @@
 }
 
 @media (min-width: 768px) {
-    .publication-card.paper-card,
-    .publication-card.poster-card {
+    .publication-card.paper-card.has-thumbnail,
+    .publication-card.poster-card.has-thumbnail {
         grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
     }
 }
@@ -35,7 +35,7 @@
         grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
     }
 
-    .publication-card.poster-card {
+    .publication-card.poster-card.has-thumbnail {
         grid-template-columns: minmax(0, 1fr);
         gap: 12px;
     }

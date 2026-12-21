@@ -1,6 +1,11 @@
 
 const news = [
     {
+        time: "[12/2026]",
+        description: "Three papers have been conditionally accepted to CHI 2027. Congratulations!",
+        link: "",
+    },
+    {
         time: "[08/2026]",
         description: "Two PhD students, Mingzhuo and Kaiyi, joined the SIX Lab!",
         link: "",
@@ -14,7 +19,6 @@ const news = [
         time: "[01/2026]",
         description: "We are excited to organize a workshop at CHI 2026. Join us in Barcelona, Spain!",
         link: "https://everydaywearableforhealth.github.io/"
-
     },
     {
         time: "[01/2026]",
