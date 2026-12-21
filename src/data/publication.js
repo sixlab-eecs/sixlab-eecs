@@ -1,6 +1,13 @@
 
 const publications = [
     {
+        title: "CallEEG: Sharing Cognitive Engagement to Support Mutual Awareness in Video-Mediated Communication",
+        authors: "Sieun Kim, Zhiyu Jia, Kevin Qu, Cherilyn Surianto, Kai Kin Sou, Felix Lu, Yiyue Luo, Junyi Zhu",
+        venue: "CHI 2027 (To appear)",
+        thumbnail: "chi27_calleeg.png",
+        links: {},
+    },
+    {
         title: "SleepVibe: Sleep Stage Monitoring Through Active Bed-Frame Vibration",
         authors: "Jiale Zhang, Shufeng Yin, Lingxiao Yang, Jisu Yim, Kaiyi Guo, Yuxuan Miao, Daniel Vena, Pei Zhang, Yiyue Luo, Junyi Zhu",
         venue: "ACM IMWUT 2026 (To Appear)",

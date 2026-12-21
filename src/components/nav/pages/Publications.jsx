@@ -15,7 +15,7 @@ function PublicationCard({ pub, compact = false }) {
             </a>
             <div className="publication-details">
                 <h3 className="pub-title mb-1">
-                    <a href={pub.links.PDF}>{pub.title}</a>
+                    {pub.links.PDF ? <a href={pub.links.PDF}>{pub.title}</a> : pub.title}
                 </h3>
                 <p className="pub-authors mb-1 text-muted">{pub.authors}</p>
                 <p className="pub-venue mb-2">{pub.venue}</p>
