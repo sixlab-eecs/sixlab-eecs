@@ -6,6 +6,11 @@ const news = [
         link: "",
     },
     {
+        time: "[09/2026]",
+        description: "SleepVibe has been accepted for publication in IMWUT 2026. Congratulations!",
+        link: "",
+    },
+    {
         time: "[08/2026]",
         description: "Two PhD students, Mingzhuo and Kaiyi, joined the SIX Lab!",
         link: "",
