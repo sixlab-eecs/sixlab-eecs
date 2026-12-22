@@ -18,6 +18,7 @@ const publications = [
         title: "RespiraFrame: On-Frame Respiratory Monitoring via Electrical Impedance Tomography and Bone-Conduction Acoustics",
         authors: "Kaiyi Guo, Shufeng Yin, Jiale Zhang, Yizhe Shen, Zuchen Li, Junyi Zhu",
         venue: "In Proceedings of ACM CHI 2027 (To appear)",
+        thumbnail: "chi27_respiraframe.png",
         links: {},
     },
     {
