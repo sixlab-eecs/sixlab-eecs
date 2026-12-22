@@ -11,6 +11,7 @@ const publications = [
         title: "ActiFlow: Active Bed-Frame Vibration Sensing for Sleep Respiratory Airflow Monitoring",
         authors: "Jiale Zhang, Shufeng Yin, Lingxiao Yang, Amanda Xia, Kaiyi Guo, Yuyan Wu, Daniel Vena, Yiyue Luo, Pei Zhang, Junyi Zhu",
         venue: "In Proceedings of ACM CHI 2027 (To appear)",
+        thumbnail: "chi27_actiflow.png",
         links: {},
     },
     {
